@@ -6,13 +6,23 @@
     <title>회원가입</title>
 </head>
 <body>
-    <h1>회원가입</h1>
+    <h1>mwp_final</h1>
+    <nav>
+        <hr>
+        <span class="right">
+            <button onclick="location.href='/users/info'">프로필</button>
+            <button onclick="location.href='/users/login'">로그인</button>
+            <button onclick="location.href='/users/reg'">회원가입</button>
+        </span>
+        <hr>
+    </nav>
+    <h2>회원가입</h2>
     <% if(error) { %>
         <p><%= msg %></p>
         <button onclick="history.go(-1)">이전으로</button>
     <%} else { %>
         <p><%= name %>님, 가입을 환영합니다!</p>
-        <button onclick="location.href='/user/login'">로그인하기</button>
+        <button onclick="location.href='/users/login'">로그인하기</button>
     <% } %>
 </body>
 </html>
