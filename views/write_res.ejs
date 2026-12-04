@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>글쓰기</title>
+</head>
+<body>
+    <h1>mwp_final</h1>
+    <nav>
+        <hr>
+        <span class="right">
+            <button onclick="location.href='/users/info'">프로필</button>
+            <button onclick="location.href='/users/login'">로그인</button>
+            <button onclick="location.href='/users/reg'">회원가입</button>
+        </span>
+        <hr>
+    </nav>
+    <h2>글쓰기</h2>
+    <% if(error) { %>
+        <p>글 등록 오류</p>
+        <button onclick="history.go(-1)">이전으로</button>
+    <%} else { %>
+        <p>글이 정상적으로 등록되었습니다!</p>
+        <button onclick="location.href='/board/list'">목록</button>
+    <% } %>
+</body>
+</html>

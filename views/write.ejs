@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>글쓰기</title>
+</head>
+<body>
+    <h1>mwp_final</h1>
+    <nav>
+        <hr>
+        <span class="right">
+            <button onclick="location.href='/users/info'">프로필</button>
+            <button onclick="location.href='/users/login'">로그인</button>
+            <button onclick="location.href='/users/reg'">회원가입</button>
+        </span>
+        <hr>
+    </nav>
+    <h2>글쓰기</h2>
+    <form name="write" action="", method="post">
+        <table>
+            <tr>
+                <td>작성자</td>
+                <td>
+                    <input type="text" name="userid" placeholder="사용할 아이디 입력" required>
+                </td>
+            </tr>
+            <tr>
+                <td>제목</td>
+                <td>
+                    <input type="text" name="title" placeholder="제목 입력" required>
+                </td>
+            </tr>
+            <tr>
+                <td>내용</td>
+                <td>
+                    <textarea name="content" cols="30" rows="10" placeholder="내용 입력" required></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="reset" value="초기화"><input type="submit" value="게시"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

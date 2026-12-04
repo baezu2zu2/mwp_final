@@ -1,0 +1,6 @@
+nav{
+    display: flex;
+}
+nav .right {
+    margin-left: auto;
+}
